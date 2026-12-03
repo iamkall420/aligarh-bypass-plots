@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<link rel="icon" href="data:,"/>
+<title>Aligarh Bypass Plots — Plots on Agra Road, Aligarh</title>
+<meta name="description" content="Residential plots for sale on Aligarh Bypass, Agra Road. 100 to 300 gaz. Call 9000000 to arrange a visit."/>
+<style>
+:root{
+  --bg:#ffffff; --bg-soft:#f7f5f0; --surface:#ffffff; --ink:#1a1a18; --ink2:#5a5751; --line:#e3ded3;
+  --green:#234f3c; --green-dark:#1b3d2f; --accent:#b7791f;
+  --radius:10px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#141412; --bg-soft:#1c1b18; --surface:#1e1d1a; --ink:#f2efe8; --ink2:#b8b3a8; --line:#33312c; --green:#2e6b52; }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:16px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;line-height:1.2;margin:0;color:var(--ink)}
+a{color:inherit}
+button,input,select,textarea{font:inherit;min-height:44px}
+input,select,textarea{font-size:16px}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+.notice{background:#fff8e1;border-bottom:1px solid #e8dcc0;color:#5c4a12;font-size:13.5px;line-height:1.5}
+@media(prefers-color-scheme:dark){.notice{background:#2a2416;color:#e6d9a8;border-color:#4a3f22}}
+.notice .wrap{padding-top:8px;padding-bottom:8px}
+.topbar{background:var(--green-dark);color:#e9e4d6;font-size:13.5px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:600}
+header.site{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;flex-wrap:wrap}
+.logo{text-decoration:none;line-height:1.25}
+.logo b{font-size:18px;display:block;font-family:Georgia,serif}
+.logo span{font-size:13px;color:var(--ink2)}
+.mcall{display:none}
+.navlinks{display:flex;gap:4px;flex-wrap:wrap}
+.navlinks button{border:0;background:transparent;padding:9px 13px;border-radius:8px;font-weight:600;cursor:pointer;color:var(--ink2)}
+.navlinks button.active{background:var(--bg-soft);color:var(--ink)}
+.navlinks .callbtn{background:var(--green);color:#fff;margin-left:6px}
+.mobilebar{display:none}
+.page{display:none}.page.active{display:block}
+.hero{padding:28px 0 8px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.hero h1{font-size:clamp(32px,5vw,46px);margin-bottom:14px}
+.hero p{color:var(--ink2);font-size:17px;margin:0 0 18px;max-width:520px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:8px;font-weight:600;border:1px solid var(--line);background:var(--surface);cursor:pointer;text-decoration:none;min-height:48px}
+.btn-primary{background:var(--green);color:#fff;border-color:var(--green)}
+.btn-wa{background:#1f7a3a;color:#fff;border-color:#1f7a3a}
+.hero-img img{width:100%;height:340px;object-fit:cover;border-radius:var(--radius)}
+.hero-facts{margin-top:16px;font-size:14.5px;color:var(--ink2);border-top:1px solid var(--line);padding-top:12px}
+.section{padding:36px 0}
+.section-soft{background:var(--bg-soft)}
+.section h2{font-size:28px;margin-bottom:8px}
+.section .intro{color:var(--ink2);max-width:640px;margin:0 0 20px}
+.filterbar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.filterbar>div{flex:1;min-width:140px}
+.filterbar label{font-size:13px;font-weight:600;color:var(--ink2);display:block;margin-bottom:5px}
+.filterbar select{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.gallery img{width:100%;height:200px;object-fit:cover;border-radius:var(--radius)}
+.video-wrap video{width:100%;border-radius:var(--radius);background:#000;display:block;aspect-ratio:16/9}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--surface)}
+.card img.ph{width:100%;height:210px;object-fit:cover}
+.card-body{padding:16px}
+.card h3{font-size:21px;margin-bottom:4px}
+.card .loc{font-size:13px;color:var(--ink2)}
+.card p.desc{color:var(--ink2);font-size:14.5px;margin:10px 0}
+.meta{font-size:14px;display:grid;gap:5px;margin:12px 0;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.meta div{display:flex;justify-content:space-between;gap:10px}
+.meta span{color:var(--ink2)}
+.price-row{display:flex;justify-content:space-between;align-items:baseline}
+.price{font-size:20px;font-weight:700}
+.card-actions{display:flex;gap:8px;margin-top:14px}
+.card-actions a{flex:1;text-align:center;padding:11px;border-radius:8px;font-weight:600;font-size:14.5px;text-decoration:none}
+.btn-call{background:var(--ink);color:var(--bg)}
+.btn-small-wa{background:#1f7a3a;color:#fff}
+.status{font-size:13px;font-weight:600;color:#1f7a3a}
+.plain-list{padding-left:20px;color:var(--ink2);display:grid;gap:8px;margin:14px 0}
+.plain-list b{color:var(--ink)}
+.two-col-text{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.two-col-text h3{font-size:21px;margin-bottom:8px}
+.two-col-text p{color:var(--ink2);margin:0 0 12px}
+.steps-simple{counter-reset:step;list-style:none;padding:0;margin:0;display:grid;gap:14px;max-width:720px}
+.steps-simple li{padding-left:42px;position:relative;color:var(--ink2)}
+.steps-simple li::before{counter-increment:step;content:counter(step);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
+.steps-simple b{color:var(--ink);display:block}
+.table{width:100%;border-collapse:collapse;font-size:15px}
+.table th,.table td{padding:11px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+.table th{font-weight:600;color:var(--ink2);font-size:13.5px}
+.avail-table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+.avail-table td,.avail-table th{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+.form{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--surface)}
+.form label{font-weight:600;font-size:14px;display:block;margin-top:13px}
+.form input,.form select,.form textarea{width:100%;margin-top:5px;padding:11px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
+.info-box{border:1px solid var(--line);border-radius:var(--radius);padding:18px;background:var(--surface)}
+.info-box h3{font-size:19px;margin-bottom:6px}
+.info-box p{color:var(--ink2);margin:0;font-size:15px}
+details{border-bottom:1px solid var(--line);padding:14px 2px}
+details summary{font-weight:600;cursor:pointer;min-height:36px;display:flex;align-items:center}
+details p{color:var(--ink2);margin:8px 0 4px;max-width:720px}
+footer{background:var(--green-dark);color:#d9d4c5;margin-top:24px;font-size:15px}
+footer .wrap{padding-top:28px;padding-bottom:28px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:24px}
+footer b{color:#fff}
+footer p{margin:6px 0 0}
+footer ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:2px}
+footer ul a{color:inherit;text-decoration:none;display:block;padding:7px 0;min-height:40px}
+footer ul a:hover{text-decoration:underline}
+.footer-legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.18);padding-top:14px;font-size:13px;opacity:.85;line-height:1.6}
+.floatwa{display:none}
+@media(max-width:900px){
+  .hero-grid,.grid2,.two-col-text{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .wrap{padding:0 14px}
+  .topbar .wrap{flex-direction:column;gap:1px;padding-top:7px;padding-bottom:7px}
+  .nav{padding:10px 0 8px;gap:8px}
+  .logo b{font-size:16.5px}
+  .mcall{display:inline-flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:600;font-size:14.5px;min-height:44px}
+  .navlinks{order:3;width:100%;flex-wrap:wrap;overflow:visible;padding-bottom:2px;gap:2px}
+  .navlinks button{flex:0 1 auto;white-space:nowrap;padding:8px 9px;font-size:14.5px}
+  .navlinks .callbtn{display:none}
+  .hero{padding:16px 0 4px}
+  .hero-img img{height:210px}
+  .hero-actions{gap:8px}
+  .hero-actions .btn{flex:1 1 28%;min-width:0;padding:12px 6px;font-size:15px}
+  .gallery{grid-template-columns:1fr 1fr}
+  .gallery img{height:150px}
+  .section{padding:28px 0}
+  .grid3{grid-template-columns:1fr}
+  .filterbar>div{min-width:calc(50% - 6px)}
+  .filterbar>div:last-child{min-width:100%}
+  .table th{display:none}
+  .table td{display:block;border:0;padding:3px 0}
+  .table tr{display:block;padding:12px;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:10px;background:var(--surface)}
+  .table{border:0}
+  footer .wrap{grid-template-columns:1fr;gap:8px}
+  .mobilebar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--surface);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+  .mobilebar button,.mobilebar a{display:flex;align-items:center;justify-content:center;min-height:52px;border:0;background:transparent;color:var(--ink2);font-size:14px;font-weight:600;border-radius:8px;cursor:pointer;text-decoration:none}
+  .mobilebar button.active{color:var(--ink);background:var(--bg-soft)}
+  .mobilebar a.mb-wa{color:#1f7a3a}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="notice"><div class="wrap">Demo website — 9000000 is a test number and the prices below are sample prices. Please call to confirm the current rate and availability.</div></div>
+<div class="topbar"><div class="wrap"><span>Agra Road Bypass, Aligarh — visits between 9am and 7pm</span><span>Call or WhatsApp: <a href="tel:9000000">9000000</a></span></div></div>
+
+<header class="site"><div class="wrap nav">
+  <a class="logo" href="#" onclick="showPage('home');return false;"><b>Aligarh Bypass Plots</b><span>Agra Road, Aligarh</span></a>
+  <a class="mcall" href="tel:9000000">Call 9000000</a>
+  <nav class="navlinks" aria-label="Main">
+    <button data-nav="home" class="active" onclick="showPage('home')">Home</button>
+    <button data-nav="plots" onclick="showPage('plots')">Plots</button>
+    <button data-nav="location" onclick="showPage('location')">Location &amp; About</button>
+    <button data-nav="contact" onclick="showPage('contact')">Contact</button>
+    <button class="callbtn" onclick="window.location.href='tel:9000000'">Call 9000000</button>
+  </nav>
+</div></header>
+
+<!-- HOME -->
+<main id="page-home" class="page active">
+  <section class="hero"><div class="wrap"><div class="hero-grid">
+    <div>
+      <h1>Plots for sale on Aligarh Bypass</h1>
+      <p>We sell residential plots on the Agra Road side of Aligarh Bypass, from 100 to 300 gaz. It is a family business. We have worked with land in Aligarh for many years, and we now focus only on this one area so we know each plot well.</p>
+      <p>If you are looking for a place to build a house, or simply want to hold land in a growing part of the city, come and see the plots in person. There is no charge for a visit and no pressure to book.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#" onclick="showPage('plots');return false;">See the plots</a>
+        <a class="btn btn-wa" href="https://wa.me/9000000?text=Hello%2C%20please%20send%20me%20the%20location%20and%20price%20for%20the%20Aligarh%20Bypass%20plots" target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn" href="tel:9000000">Call 9000000</a>
+      </div>
+      <div class="hero-facts">Prices start from around Rs 16,500 per gaz for the sample plots listed here. Sizes from 100 to 300 gaz. Registry can be done once payment is complete.</div>
+    </div>
+    <div class="hero-img">
+      <img src="assets/plot-03.jpg" alt="The plot land on Aligarh Bypass, Agra Road — open, levelled land with trees along the edge"/>
+    </div>
+  </div></div></section>
+
+  <section class="section"><div class="wrap">
+    <h2>Find a plot</h2>
+    <p class="intro">Use the filters below if you already know the size or budget you have in mind. If you are not sure, just call us and tell us your budget — we will tell you honestly what is available.</p>
+    <div class="filterbar">
+      <div><label for="fSize">Plot size</label><select id="fSize"><option value="">Any size</option><option>100 Gaz</option><option>125 Gaz</option><option>150 Gaz</option><option>200 Gaz</option><option>250 Gaz</option><option>300 Gaz</option></select></div>
+      <div><label for="fBudget">Budget</label><select id="fBudget"><option value="">Any budget</option><option value="20">Up to Rs 20 lakh</option><option value="30">Up to Rs 30 lakh</option><option value="40">Up to Rs 40 lakh</option><option value="60">Up to Rs 60 lakh</option></select></div>
+      <div><label for="fFacing">Facing</label><select id="fFacing"><option value="">Any</option><option>East</option><option>West</option><option>North</option></select></div>
+      <div><button class="btn btn-primary" style="width:100%" onclick="applyFilter()">Search</button></div>
+    </div>
+  </div></section>
+
+  <section class="section" style="padding-top:0"><div class="wrap">
+    <h2>Plots people ask about most</h2>
+    <p class="intro">Each listing shows the size, dimensions, facing, road width and total price, so you can compare before you visit.</p>
+    <div class="grid3" id="featuredGrid"></div>
+    <p style="margin-top:16px"><a href="#" onclick="showPage('plots');return false;">See all 6 plots</a></p>
+  </div></section>
+
+  <section class="section" style="padding-top:0"><div class="wrap">
+    <h2>Watch the site visit</h2>
+    <p class="intro">A short video of the plots, filmed at the site, so you can see the land and the surroundings before you come.</p>
+    <div class="video-wrap"><video controls preload="metadata" poster="assets/video-poster.jpg"><source src="assets/site-visit-720p.mp4" type="video/mp4"/></video></div>
+    <p style="margin-top:10px"><a href="assets/site-visit-1080p.mp4" target="_blank" rel="noopener">Watch in full quality (1080p)</a></p>
+  </div></section>
+
+  <section class="section" style="padding-top:0"><div class="wrap">
+    <h2>Photos of the plots</h2>
+    <p class="intro">Photos of the land on Agra Road Bypass, taken at the site.</p>
+    <div class="gallery">
+      <img src="assets/plot-01.jpg" alt="Open plot land on Aligarh Bypass, levelled and ready, with trees at the far edge"/>
+      <img src="assets/plot-02.jpg" alt="The plot land seen from the shaded side, with the brick boundary wall behind"/>
+      <img src="assets/plot-03.jpg" alt="Wide view across the plots on Agra Road Bypass"/>
+      <img src="assets/plot-04.jpg" alt="The plots looking towards the trees and the neighbouring houses"/>
+      <img src="assets/plot-05.jpg" alt="Open land at the plots, with the tree line along one side"/>
+      <img src="assets/plot-06.jpg" alt="The plot land near the road side, with houses in the distance"/>
+    </div>
+  </div></section>
+
+  <section class="section section-soft"><div class="wrap">
+    <h2>About this location</h2>
+    <div class="two-col-text">
+      <div>
+        <p>The Bypass is where Aligarh is growing. Land here costs much less than in Civil Lines, the road connects directly towards Agra and Mathura, and new colonies and businesses are coming up along it every year.</p>
+        <p>Within the project there is a 40 ft main road, with 30 ft and 25 ft internal roads. Electricity and water lines are in place, and you can start construction as soon as the plot is in your name.</p>
+      </div>
+      <div>
+        <h3>Papers and registry</h3>
+        <p>This is the part buyers worry about most, and rightly so. We show the registry papers and mutation record during your visit, before you pay anything. You are welcome to take copies and have them checked by your own lawyer or at the tehsil.</p>
+        <p><a href="#" onclick="showPage('location');return false;">More about the location and distances</a></p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section"><div class="wrap">
+    <h2>How buying works</h2>
+    <p class="intro">It is a simple process, and we will explain each step when we meet.</p>
+    <ol class="steps-simple">
+      <li><b>Talk to us</b> Call or message on WhatsApp. We will send the location, the layout and the current price list.</li>
+      <li><b>Visit the site</b> Come to the Bypass and see the plot, the road and the surrounding area yourself. Check the papers at the same time.</li>
+      <li><b>Book the plot</b> If you decide to go ahead, a booking of Rs 51,000 holds the plot for you. You will get a receipt and a written agreement.</li>
+      <li><b>Registry and possession</b> Once the full payment is made, we complete the registry and hand over possession. We also help with the mutation afterwards.</li>
+    </ol>
+  </div></section>
+</main>
+
+<!-- PLOTS -->
+<main id="page-plots" class="page">
+  <section class="section"><div class="wrap">
+    <h2 style="font-size:34px;margin-bottom:8px">All plots</h2>
+    <p class="intro">All of these plots are on Agra Road Bypass. Sizes are given in gaz and square feet, along with the length and width, facing, road and total price. If a plot is sold, we say so clearly here so you do not waste a trip.</p>
+    <div id="allPlotsGrid" class="grid3"></div>
+
+    <h3 style="font-size:22px;margin:36px 0 6px">What is available right now</h3>
+    <p style="color:var(--ink2);margin:0;max-width:640px">A quick summary of the layout. The main road is 40 ft wide on the Bypass side, with a 30 ft road inside.</p>
+    <div style="overflow-x:auto">
+    <table class="avail-table">
+      <tr><th>Plot</th><th>Size</th><th>Status</th></tr>
+      <tr><td>P-01</td><td>100 gaz</td><td>Available</td></tr>
+      <tr><td>P-03</td><td>125 gaz</td><td>Available</td></tr>
+      <tr><td>P-04</td><td>150 gaz</td><td>Available</td></tr>
+      <tr><td>P-05</td><td>150 gaz</td><td>Available</td></tr>
+      <tr><td>P-06</td><td>200 gaz</td><td>Available</td></tr>
+      <tr><td>P-09</td><td>300 gaz, corner</td><td>Available</td></tr>
+    </table>
+    </div>
+    <img src="assets/plot-04.jpg" alt="The plot land and the internal roads on Agra Road Bypass" style="width:100%;height:320px;object-fit:cover;border-radius:10px;margin-top:20px"/>
+  </div></section>
+</main>
+
+<!-- LOCATION & ABOUT -->
+<main id="page-location" class="page">
+  <section class="section"><div class="wrap">
+    <h2 style="font-size:34px;margin-bottom:14px">Location and about us</h2>
+    <div class="grid2" style="align-items:start">
+      <img src="assets/plot-02.jpg" alt="The plot land on Agra Road Bypass, with the brick boundary wall and trees" style="width:100%;height:100%;min-height:300px;object-fit:cover;border-radius:10px"/>
+      <div>
+        <h3 style="font-size:22px;margin-bottom:8px">Who we are</h3>
+        <p style="color:var(--ink2)">We are a family-run business from Aligarh. For years the work was done the old way — through people who knew us and word of mouth. This website is simply a way for more people to find us.</p>
+        <p style="color:var(--ink2)">We only sell plots, and only on the Bypass. That keeps things simple: we know the history of the land we list, who owned it before, and whether the papers are in order. If we would not buy a plot ourselves, we do not list it.</p>
+        <ul class="plain-list">
+          <li>One area only — <b>Agra Road Bypass</b> — so we know it properly</li>
+          <li>Papers checked before a plot is listed</li>
+          <li>Price told clearly at the start, in writing at booking</li>
+          <li>Help with mutation and possession after the registry</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="font-size:24px;margin:36px 0 10px">How far is everything?</h3>
+    <p style="color:var(--ink2);max-width:640px;margin:0 0 10px">Distances are approximate, from the project. We will send you the exact location pin on WhatsApp so you can check the route yourself.</p>
+    <table class="table">
+      <tr><th>Place</th><th>Distance</th><th>Note</th></tr>
+      <tr><td><b>Aligarh Bypass (Agra Road)</b></td><td>On the Bypass itself</td><td>Straight road towards Agra and Mathura</td></tr>
+      <tr><td><b>Centre Point and Civil Lines</b></td><td>About 6–8 km</td><td>Main market, schools and hospitals</td></tr>
+      <tr><td><b>Aligarh Muslim University</b></td><td>About 7–9 km</td><td>Steady demand from staff and students</td></tr>
+      <tr><td><b>Aligarh railway station</b></td><td>About 7–8 km</td><td>Main Delhi–Kanpur line</td></tr>
+      <tr><td><b>Government hospital and medical college</b></td><td>About 6–7 km</td><td>Nearest large hospital</td></tr>
+      <tr><td><b>Agra</b></td><td>About 85 km</td><td>Direct by the Bypass, no need to cross the city</td></tr>
+    </table>
+
+    <div class="two-col-text" style="margin-top:32px">
+      <div>
+        <h3>Papers you will get</h3>
+        <p>The registry deed, the previous ownership chain, the khatauni and mutation record, and the layout map. Originals are shown at the visit. Take copies home and have them verified independently — we encourage it.</p>
+      </div>
+      <div>
+        <h3>Loans</h3>
+        <p>We can help with the documents a bank asks for if you want a plot or construction loan. Whether the loan is approved depends on the bank, but we will give you whatever paperwork you need from our side.</p>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<!-- CONTACT -->
+<main id="page-contact" class="page">
+  <section class="section"><div class="wrap">
+    <h2 style="font-size:34px;margin-bottom:8px">Contact us</h2>
+    <p class="intro">The easiest way is to call or message us. If you would like to visit, tell us a day and time and we will be there to show you around.</p>
+    <div class="grid2" style="align-items:start">
+      <div class="form">
+        <h3 style="font-size:21px">Send an enquiry</h3>
+        <p style="color:var(--ink2);margin:6px 0 0;font-size:14.5px">Fill this in and press the button — it will open WhatsApp with your message already written. You just need to press send there.</p>
+        <label for="enqName">Your name *</label><input id="enqName" placeholder="For example, Rahul Kumar"/>
+        <label for="enqPhone">Mobile number *</label><input id="enqPhone" inputmode="tel" placeholder="For example, 98XXXXXXXX"/>
+        <label for="enqPlot">Which plot or size?</label>
+        <select id="enqPlot"><option>100 Gaz</option><option>125 Gaz</option><option selected>150 Gaz</option><option>200 Gaz</option><option>250 Gaz</option><option>300 Gaz (corner)</option><option>Not sure yet — just want information</option></select>
+        <label for="enqBudget">Budget (in lakhs)</label><input id="enqBudget" placeholder="For example, 25"/>
+        <label for="enqWhen">When would you like to visit?</label><input id="enqWhen" placeholder="For example, Sunday around 11am"/>
+        <label for="enqMsg">Anything else?</label><textarea id="enqMsg" rows="3" placeholder="Questions about papers, instalments, loans and so on"></textarea>
+        <button class="btn btn-wa" style="width:100%;margin-top:16px" onclick="sendEnquiry()">Send on WhatsApp</button>
+        <p id="enqOk" style="display:none;font-weight:600"></p>
+      </div>
+      <div style="display:grid;gap:14px">
+        <div class="info-box"><h3>Phone and WhatsApp</h3><p style="font-size:20px;font-weight:700;color:var(--ink)">9000000 <span style="font-size:13px;font-weight:400;color:var(--ink2)">(test number)</span></p><p>Open every day, 9am to 7pm.<br/>Email: aligarhbypassplots@test.in (test)</p><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn btn-primary" href="tel:9000000">Call</a><a class="btn btn-wa" href="https://wa.me/9000000" target="_blank" rel="noopener">WhatsApp</a></div></div>
+        <div class="info-box"><h3>Site address</h3><p>Agra Road Bypass, Aligarh, Uttar Pradesh. The project is just off the main Bypass road — we will send the exact pin on WhatsApp.</p><p style="margin-top:10px"><a href="https://www.google.com/maps/search/Agra+Road+Bypass+Aligarh" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+        <div class="info-box"><h3>Visiting</h3><p>Visits are free, any day between 9am and 7pm. On weekends it helps to call first so you do not have to wait. If you do not have your own vehicle, call us and we will explain the easiest way to reach the Bypass.</p></div>
+      </div>
+    </div>
+
+    <h3 style="font-size:24px;margin:38px 0 6px">Questions we are often asked</h3>
+    <details open><summary>Is the price on the website final?</summary><p>No. The prices here are sample prices for this demo website. The real price depends on the exact plot — whether it is on the main road, inside a lane, a corner, or east facing. When you visit, we will give you the price in writing, and that is the price that goes into your booking agreement. It does not change afterwards.</p></details>
+    <details><summary>How do I check the papers? I do not know much about land.</summary><p>That is a fair question, and the most important one. At your visit we show the registry chain and khatauni first. Take copies, show them to your own lawyer, or check at the tehsil. Take your time — we would rather you are sure before you book.</p></details>
+    <details><summary>Can I pay in instalments?</summary><p>Yes. Booking starts at Rs 51,000, and we can work out a simple instalment plan for the rest based on your budget. The registry is done once the full amount is paid.</p></details>
+    <details><summary>Can I build a house straight away?</summary><p>Yes. Possession is handed over at registry, and electricity and water are available in the project. We can also point you to local people for the house map approval and construction if that helps.</p></details>
+    <details><summary>I live outside Aligarh. Can I book without visiting?</summary><p>You can. We can show you the plot, road and papers on a video call and send the layout and location on WhatsApp. Even so, our honest advice is that you, or someone from your family, should see the plot once in person before the registry.</p></details>
+    <details><summary>Is 9000000 your real number?</summary><p>No, it is a test number used while the website is being made. It will be replaced with the real number across the whole site in one go.</p></details>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><b style="font-size:18px">Aligarh Bypass Plots</b><p>Residential plots on Agra Road Bypass, Aligarh.<br/>100 to 300 gaz. Visits free, every day 9am to 7pm.</p><p style="margin-top:12px"><a href="tel:9000000" style="color:#fff;font-weight:600">Call 9000000</a> &nbsp;·&nbsp; <a href="https://wa.me/9000000?text=Hello%2C%20please%20send%20me%20plot%20details" target="_blank" rel="noopener" style="color:#fff;font-weight:600">WhatsApp</a></p></div>
+  <div><b>Pages</b><ul><li><a href="#" onclick="showPage('home');return false;">Home</a></li><li><a href="#" onclick="showPage('plots');return false;">Plots</a></li><li><a href="#" onclick="showPage('location');return false;">Location &amp; About</a></li><li><a href="#" onclick="showPage('contact');return false;">Contact</a></li></ul></div>
+  <div><b>Contact</b><ul><li>Phone: <a href="tel:9000000">9000000</a> (test number)</li><li>WhatsApp: 9000000</li><li>Agra Road Bypass, Aligarh, UP</li><li>9am – 7pm, every day</li></ul><p style="margin-top:10px"><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top</a></p></div>
+  <div class="footer-legal">This is a demo website. The phone number 9000000 and all prices, sizes, road widths, facilities and distances shown are samples — please confirm the final details with us when you visit. As with any land purchase, please have the papers checked independently before you buy.</div>
+</div></footer>
+
+<nav class="mobilebar" aria-label="Quick actions">
+  <button data-mnav="home" class="active" onclick="showPage('home')">Home</button>
+  <button data-mnav="plots" onclick="showPage('plots')">Plots</button>
+  <a href="tel:9000000">Call</a>
+  <a class="mb-wa" href="https://wa.me/9000000?text=Hello%2C%20please%20send%20me%20plot%20details%20and%20location" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<script>
+var PLOTS=[
+ {id:"P-01",size:100,sizeLabel:"100 Gaz",dim:"20 x 45 ft",sqft:"900 sq ft",facing:"West",road:"30 ft road",rate:16500,status:"Available",img:"assets/plot-01.jpg",desc:"A good first plot for a small family. In a quiet lane, about two minutes inside from the Bypass."},
+ {id:"P-03",size:125,sizeLabel:"125 Gaz",dim:"25 x 45 ft",sqft:"1,125 sq ft",facing:"East",road:"30 ft road",rate:17000,status:"Available",img:"assets/plot-02.jpg",desc:"East facing, so the front of the house gets the morning sun. This size is asked for a lot."},
+ {id:"P-04",size:150,sizeLabel:"150 Gaz",dim:"27 x 50 ft",sqft:"1,350 sq ft",facing:"West",road:"40 ft main road",rate:16500,status:"Available",img:"assets/plot-04.jpg",desc:"Our most common size. Enough room for a 3BHK house with parking, on the main road."},
+ {id:"P-05",size:150,sizeLabel:"150 Gaz",dim:"30 x 45 ft",sqft:"1,350 sq ft",facing:"East",road:"30 ft road",rate:17000,status:"Available",img:"assets/plot-05.jpg",desc:"A wide 30 ft front, which makes the house plan easier and the house more open and airy."},
+ {id:"P-06",size:200,sizeLabel:"200 Gaz",dim:"36 x 50 ft",sqft:"1,800 sq ft",facing:"West",road:"40 ft main road",rate:16500,status:"Available",img:"assets/plot-06.jpg",desc:"Suitable for a larger family, or a house with a floor built for rent. Faces the main road."},
+ {id:"P-09",size:300,sizeLabel:"300 Gaz",dim:"45 x 60 ft",sqft:"2,700 sq ft",facing:"North",road:"Corner, 40 ft + 30 ft",rate:17500,status:"Available",img:"assets/plot-03.jpg",desc:"A corner plot with roads on two sides, so it gets the most light and air. Good for a large house."}
+];
+function fmt(n){return "Rs "+n.toLocaleString("en-IN");}
+function cardHTML(p){
+  var total=p.size*p.rate;
+  return '<article class="card"><img class="ph" src="'+p.img+'" alt="'+p.sizeLabel+' plot, '+p.facing+' facing, '+p.road+'"/><div class="card-body"><div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline"><h3>'+p.sizeLabel+' plot</h3><span class="status">Available</span></div><div class="loc">'+p.id+' · Agra Road Bypass</div><p class="desc">'+p.desc+'</p><div class="meta"><div><span>Size</span><b>'+p.dim+' ('+p.sqft+')</b></div><div><span>Facing</span><b>'+p.facing+'</b></div><div><span>Road</span><b>'+p.road+'</b></div><div><span>Rate</span><b>'+fmt(p.rate)+' per gaz</b></div></div><div class="price-row"><span style="color:var(--ink2);font-size:13.5px">Total price</span><span class="price">'+fmt(total)+'</span></div><div style="font-size:13.5px;color:var(--ink2)">Booking Rs 51,000</div><div class="card-actions"><a class="btn-call" href="tel:9000000">Call</a><a class="btn-small-wa" target="_blank" rel="noopener" href="https://wa.me/9000000?text='+encodeURIComponent("Hello, please send me details and location for plot "+p.id+" ("+p.sizeLabel+", "+fmt(total)+")")+'">WhatsApp</a></div></div></article>';
+}
+function render(){
+  document.getElementById("featuredGrid").innerHTML=PLOTS.slice(0,3).map(cardHTML).join("");
+  document.getElementById("allPlotsGrid").innerHTML=PLOTS.map(cardHTML).join("");
+}
+function showPage(name){
+  var pages=document.querySelectorAll(".page"); for(var i=0;i<pages.length;i++) pages[i].classList.remove("active");
+  document.getElementById("page-"+name).classList.add("active");
+  var btns=document.querySelectorAll("[data-nav]"); for(var j=0;j<btns.length;j++) btns[j].classList.toggle("active", btns[j].getAttribute("data-nav")===name);
+  var mbtns=document.querySelectorAll("[data-mnav]"); for(var k=0;k<mbtns.length;k++) mbtns[k].classList.toggle("active", mbtns[k].getAttribute("data-mnav")===name);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function applyFilter(){
+  showPage("plots");
+  var size=document.getElementById("fSize").value, budget=document.getElementById("fBudget").value, facing=document.getElementById("fFacing").value;
+  var list=PLOTS.filter(function(p){
+    if(size && p.sizeLabel!==size) return false;
+    if(facing && p.facing!==facing) return false;
+    if(budget && (p.size*p.rate) > parseInt(budget,10)*100000) return false;
+    return true;
+  });
+  document.getElementById("allPlotsGrid").innerHTML= list.length? list.map(cardHTML).join("") : '<p style="grid-column:1/-1;border:1px solid var(--line);border-radius:10px;padding:18px"><b>Nothing matches that search.</b><br/>Call us on <a href="tel:9000000"><b>9000000</b></a> — a new plot may have come in that is not listed here yet.</p>';
+}
+function sendEnquiry(){
+  var name=document.getElementById("enqName").value.trim(), phone=document.getElementById("enqPhone").value.trim();
+  var ok=document.getElementById("enqOk");
+  if(!name||!phone){ ok.style.display="block"; ok.style.color="#b91c1c"; ok.textContent="Please fill in your name and mobile number first."; return; }
+  var txt="Hello, I am "+name+" ("+phone+"). I am interested in a "+document.getElementById("enqPlot").value+" plot on Aligarh Bypass. Budget: "+(document.getElementById("enqBudget").value||"-")+" lakh. I would like to visit: "+(document.getElementById("enqWhen").value||"-")+". "+document.getElementById("enqMsg").value;
+  ok.style.display="block"; ok.style.color=""; ok.textContent="Opening WhatsApp — please press send there.";
+  window.open("https://wa.me/9000000?text="+encodeURIComponent(txt),"_blank");
+}
+render();
+</script>
+</body>
+</html>
